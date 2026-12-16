@@ -1345,3 +1345,4 @@
 2026-12-16T21:08:36 | docs: update documentation
 2026-12-16T16:25:44 | fix: correct calculation logic
 2026-12-16T09:58:46 | docs: update documentation
+2026-12-16T16:06:30 | feat: add new utility function
