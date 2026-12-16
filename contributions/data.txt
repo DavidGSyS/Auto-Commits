@@ -1343,3 +1343,4 @@
 2026-12-16T13:08:00 | build: update dependencies
 2026-12-16T17:07:48 | docs: update documentation
 2026-12-16T21:08:36 | docs: update documentation
+2026-12-16T16:25:44 | fix: correct calculation logic
